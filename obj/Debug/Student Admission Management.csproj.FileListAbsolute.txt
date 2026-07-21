@@ -1,0 +1,7 @@
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\obj\Debug\Student Admission Management.csproj.AssemblyReference.cache
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\obj\Debug\Student Admission Management.csproj.CoreCompileInputs.cache
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\bin\Debug\Student Admission Management.exe.config
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\bin\Debug\Student Admission Management.exe
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\bin\Debug\Student Admission Management.pdb
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\obj\Debug\Student Admission Management.exe
+D:\Uploads\NET\LAB\Student Admission Management\Student Admission Management\obj\Debug\Student Admission Management.pdb
